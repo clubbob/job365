@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T22:59:12.387Z",
+  "generatedAt": "2026-12-02T14:18:32.399Z",
   "source": "mme+heuristic",
   "targets": [
     {"name":"세운MPC","crawlSourceId":"mid-6098195021","careersUrl":"https://www.mpc.co.kr/recruit","businessNumber":"609-81-95021"},
@@ -6358,6 +6358,11 @@
     {"name":"코스맥스아이큐어","crawlSourceId":"mid-1438129808","careersUrl":"https://www.haijob.co.kr/","businessNumber":"143-81-29808"},
     {"name":"(주)케이지프레시","crawlSourceId":"mid-1098155970","careersUrl":"https://kr.findjob24h.com/11-23-job162853","businessNumber":"109-81-55970"},
     {"name":"(주)로지스마일","crawlSourceId":"mid-4018136845","careersUrl":"https://ka.ds.kakao.com/click/http%3A%2F%2Fwww.navimro.com%3Futm_source%3Dkakao%26utm_medium%3Dkeyword%26utm_term%3D%25EA%25B8%25B0%25EC%2597%2585%25EC%25A0%2584%25EC%259A%25A9%26utm_source%3Dkakao%26utm_medium%3Dkeyword%26utm_campaign%3DPREMIUM_LINK%26utm_term%3D%25EB%25A1%259C%25EC%25A7%2580%25EC%258A%25A4%25EB%25A7%2588%25EC%259D%25BC%25EC%25B1%2584%25EC%259A%25A9%26k_campaign%3D461581404074139649%26k_adgroup%3D461814288769060865%26k_media%3DPREMIUM_LINK_SEARCH%26k_creative%3D461462612027367424%26k_creativelink%3D461862864836595712%26k_rank%3D1%26k_keyword%3D%25EC%258A%25A4%25EB%25A7%2588%25EC%259D%25BC%26k_keyword_id%3D462188114101166081%26k_keyword_type%3D1%26k_query%3D%25EB%25A1%259C%25EC%25A7%2580%25EC%258A%25A4%25EB%25A7%2588%25EC%259D%25BC%25EC%25B1%2584%25EC%259A%25A9%26kclid%3DE0-GkDI1pU-yoTLyHz0qJA66pdDAKXpWiqbnfXyy0UfULf-FIBuvDTNcCXFVlWwb/Tpn-g6RqQ1niHX5g47_V_1dcnRosHPSo62K3U4DELwwwi9I3K1lmvhTgA48MFaLCg8GRln3VIpzf2dxrOgIeefI89XrXv7Qnr02Z8_eKlAS9NpvlsIBFKltkmvsbf2biw4EgGDSdEIXkiYHKa20BlO7MAnXPp7GAH_MfUACuTkF6-PeCJpVd2bVqHw3BcgQFTKGw8z0lshw1QB6PcEdaeb5nPw9SjZZHdFlco6yC3Coiz6CqHhD-zy_Bbxci413KUFd4fUIzbUNLs8QcbW3folakOUKH6sNlqmxIZTPbKYTPFy1j1K6T2bVCFd9bebsLg9jxBI0h-D2Qo7sPmmPdzPni1Mva69xWtY9ChLd12iRILZtpmJuKjpVkM_oMYmGlbPQvbXq2p9ndW0g8II6fHXRoGetSk_mpFSQfz_Uv-bIJfa77M1SQbC5FczkHacDdfN37F8LfdI24ax76qsXlD3_UtgwPoYF0_CIWWCcH_41VSziXWRPW9KL9Uu_6kia4yYmisCZStalmclVPrLi6wyxmqcfEaKBxWYZhSjGuljIXlG7RMuY2JVVEJ0ri1_Ix4Gns7Sni2jsPC045FyqyiGcwXks=?p=2z502pS2x6wy4TqQUHuUmw","businessNumber":"401-81-36845"},
-    {"name":"현담산업(주)","crawlSourceId":"mid-3128114139","careersUrl":"https://kr.findjob24h.com/%ED%98%84%EB%8B%B4%EC%82%B0%EC%97%85-recruit-com7090","businessNumber":"312-81-14139"}
+    {"name":"현담산업(주)","crawlSourceId":"mid-3128114139","careersUrl":"https://kr.findjob24h.com/%ED%98%84%EB%8B%B4%EC%82%B0%EC%97%85-recruit-com7090","businessNumber":"312-81-14139"},
+    {"name":"에스티엑스마린서비스","crawlSourceId":"mid-6028154470","careersUrl":"https://www.koswec.or.kr/","businessNumber":"602-81-54470"},
+    {"name":"삼익물류주식회사","crawlSourceId":"mid-6098116803","careersUrl":"https://kr.findjob24h.com/%EC%82%BC%EC%9D%B5%EB%AC%BC%EB%A5%98%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC-recruit-com43839","businessNumber":"609-81-16803"},
+    {"name":"(주)올레건설","crawlSourceId":"mid-2128123304","careersUrl":"https://kr.findjob24h.com/%EC%A3%BC-%EC%98%AC%EB%A0%88%EA%B1%B4%EC%84%A4-%EC%9D%BC%EB%B0%98%EA%B8%B0%EC%97%85-recruit-com132125","businessNumber":"212-81-23304"},
+    {"name":"주식회사 슈피겐뷰티","crawlSourceId":"mid-6798801142","careersUrl":"http://www.shopma.net","businessNumber":"679-88-01142"},
+    {"name":"코어텍 주식회사","crawlSourceId":"mid-5038132956","careersUrl":"https://workon.net/ko/recruit/kDNudVEASnS2JsD","businessNumber":"503-81-32956"}
   ]
 }
