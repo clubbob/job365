@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T23:24:14.919Z",
+  "generatedAt": "2026-12-09T02:16:18.968Z",
   "source": "mme+heuristic",
   "targets": [
     {"name":"세운MPC","crawlSourceId":"mid-6098195021","careersUrl":"https://www.mpc.co.kr/recruit","businessNumber":"609-81-95021"},
@@ -6242,6 +6242,11 @@
     {"name":"(주)한국낚시채널","crawlSourceId":"mid-1198679576","careersUrl":"https://www.mediajob.co.kr/recruit/recruit.htm?cmd=cominfo&com_idx=2945","businessNumber":"119-86-79576"},
     {"name":"(주)미래도건설","crawlSourceId":"mid-4098641459","careersUrl":"http://www.miraedo.com/","businessNumber":"409-86-41459"},
     {"name":"주식회사 놀이의발견","crawlSourceId":"mid-8798601942","careersUrl":"https://ka.ds.kakao.com/click/http%3A%2F%2Fwww.navimro.com%3Futm_source%3Dkakao%26utm_medium%3Dkeyword%26utm_term%3D%25EA%25B8%25B0%25EC%2597%2585%25EC%25A0%2584%25EC%259A%25A9%26utm_source%3Dkakao%26utm_medium%3Dkeyword%26utm_campaign%3DPREMIUM_LINK%26utm_term%3D%25EB%2586%2580%25EC%259D%25B4%25EC%259D%2598%25EB%25B0%259C%25EA%25B2%25AC%25EC%25B1%2584%25EC%259A%25A9%26k_campaign%3D461581028595986432%26k_adgroup%3D461814304634068993%26k_media%3DPREMIUM_LINK_SEARCH%26k_creative%3D461205927981768704%26k_creativelink%3D461859332758671361%26k_rank%3D1%26k_keyword%3D%25EB%2586%2580%25EC%259D%25B4%26k_keyword_id%3D461871016961347584%26k_keyword_type%3D1%26k_query%3D%25EB%2586%2580%25EC%259D%25B4%25EC%259D%2598%25EB%25B0%259C%25EA%25B2%25AC%25EC%25B1%2584%25EC%259A%25A9%26kclid%3D4SS8UOIcZr_qmrh7zIdJc29uQuTsY1UVWTcc20lgRpdEgkKx1wOY1KzvAVECuhXx/Tpn-g6RqQ1niHX5g47_V_1dcnRosHPSo62K3U4DELwo2jN00LlBsuBDgDIwOFaLCg8GRln3VIpzf2dxrOgIeefI89XrXv7Qnr02Z8_eKlAS9Np3tsIBFKltkmvsbf2biw4EgGDSbEJv6lY-LZGgLnNHhC2CIv6nvB-oHTRalUlxi9_uNLpAz17s6DALEOxwOUa_h4zE4pVstSxiKdkhCZL1iPw9SjZZHdFlco6yC3CoiyaDnPmHwjyTMWSA2503cV2pVO1ord0oQ48ZMODmQ6wupYlmeupdh5CAUYDXBYtDOQ3lg0KHP2LBEWqJDY5Rejda3E45z4HzJ47ACrkHGxv-lzMDb9cJKu95UgKRk0Q1ta4MnnpyalsRqfPINb2mQQf06KmKu1dvKU0wgOJyMGHNtDedEl-q4Hk4RwaU47bYZa6mtKxXJOj9TdG8fNcfQY8vjRsyIcpuvOwa7847oSWfMpFkPp4lx-yQQWnVR8toFH26eWkmA96f7Vuv5kXzolI61vigRt757bUJavbmX7mp-sY7adK03V4goVC2j0CoP02eFau9ufl4TfEzj0qEx523tsX3v0TlaB0Y2EXuz0GIgAUtq?p=2z502pS2x6wy4TqQUHuUmw","businessNumber":"879-86-01942"},
-    {"name":"인화정공(주)","crawlSourceId":"mid-6098136060","careersUrl":"https://kbizin.com/","businessNumber":"609-81-36060"}
+    {"name":"인화정공(주)","crawlSourceId":"mid-6098136060","careersUrl":"https://kbizin.com/","businessNumber":"609-81-36060"},
+    {"name":"(주)스시로한국","crawlSourceId":"mid-2148875700","careersUrl":"http://www.wowtv.co.kr","businessNumber":"214-88-75700"},
+    {"name":"(주)엠아이텍","crawlSourceId":"mid-2038148392","careersUrl":"https://mitech.career.rivers.co.kr/","businessNumber":"203-81-48392"},
+    {"name":"(주)세원종합상사","crawlSourceId":"mid-2118170293","careersUrl":"https://job.career.co.kr/recruit/view/22188129","businessNumber":"211-81-70293"},
+    {"name":"에쓰푸드(주)","crawlSourceId":"mid-1258116926","careersUrl":"https://job.career.co.kr/recruit/view/22197358","businessNumber":"125-81-16926"},
+    {"name":"록앤올(주)","crawlSourceId":"mid-2208799675","careersUrl":"https://kbench.com/","businessNumber":"220-87-99675"}
   ]
 }
