@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T08:19:32.262Z",
+  "generatedAt": "2026-12-14T06:55:49.863Z",
   "source": "mme+heuristic",
   "targets": [
     {"name":"세운MPC","crawlSourceId":"mid-6098195021","careersUrl":"https://www.mpc.co.kr/recruit","businessNumber":"609-81-95021"},
@@ -6247,6 +6247,7 @@
     {"name":"(주)엠아이텍","crawlSourceId":"mid-2038148392","careersUrl":"https://mitech.career.rivers.co.kr/","businessNumber":"203-81-48392"},
     {"name":"(주)세원종합상사","crawlSourceId":"mid-2118170293","careersUrl":"https://job.career.co.kr/recruit/view/22188129","businessNumber":"211-81-70293"},
     {"name":"에쓰푸드(주)","crawlSourceId":"mid-1258116926","careersUrl":"https://job.career.co.kr/recruit/view/22197358","businessNumber":"125-81-16926"},
-    {"name":"록앤올(주)","crawlSourceId":"mid-2208799675","careersUrl":"https://kbench.com/","businessNumber":"220-87-99675"}
+    {"name":"록앤올(주)","crawlSourceId":"mid-2208799675","careersUrl":"https://kbench.com/","businessNumber":"220-87-99675"},
+    {"name":"크루셜텍(주)","crawlSourceId":"mid-3128148041","careersUrl":"http://www.zdnet.co.kr/ArticleView.asp?artice_id=20150604164434","businessNumber":"312-81-48041"}
   ]
 }
