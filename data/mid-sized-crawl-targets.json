@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:29:15.456Z",
+  "generatedAt": "2026-12-22T21:49:48.241Z",
   "source": "mme+heuristic",
   "targets": [
     {"name":"세운MPC","crawlSourceId":"mid-6098195021","careersUrl":"https://www.mpc.co.kr/recruit","businessNumber":"609-81-95021"},
@@ -6289,6 +6289,20 @@
     {"name":"주식회사 피너툰","crawlSourceId":"mid-6458701104","careersUrl":"https://swebin.com/","businessNumber":"645-87-01104"},
     {"name":"고려종합물류(주)","crawlSourceId":"mid-1428127001","careersUrl":"https://www.jobploy.kr/ko","businessNumber":"142-81-27001"},
     {"name":"수인약품(주)","crawlSourceId":"mid-2218108248","careersUrl":"https://biz.heraldcorp.com/article/10716409?ref=naver","businessNumber":"221-81-08248"},
-    {"name":"주식회사키이스트","crawlSourceId":"mid-1208166644","careersUrl":"http://www.mediajob.co.kr","businessNumber":"120-81-66644"}
+    {"name":"주식회사키이스트","crawlSourceId":"mid-1208166644","careersUrl":"http://www.mediajob.co.kr","businessNumber":"120-81-66644"},
+    {"name":"(주)인터로조","crawlSourceId":"mid-1258134657","careersUrl":"https://www.interojo.com/kr/contact/careers","businessNumber":"125-81-34657"},
+    {"name":"오로라월드(주)","crawlSourceId":"mid-2158102803","careersUrl":"https://auroraworld-hr.recruiter.co.kr/appsite/company/index","businessNumber":"215-81-02803"},
+    {"name":"(주)윈피앤에스","crawlSourceId":"mid-2188100686","careersUrl":"https://www.wipscorp.com/job-view?id=721","businessNumber":"218-81-00686"},
+    {"name":"기보스틸","crawlSourceId":"mid-2298136976","careersUrl":"https://www.ferrotimes.com/","businessNumber":"229-81-36976"},
+    {"name":"(주)삼화에너지","crawlSourceId":"mid-3128659825","careersUrl":"https://www.newploy.com/store2203194-ma8882","businessNumber":"312-86-59825"},
+    {"name":"(주)케이에스엠컴포넌트","crawlSourceId":"mid-1378161079","careersUrl":"https://www.jobda.im/","businessNumber":"137-81-61079"},
+    {"name":"미래비젼주식회사","crawlSourceId":"mid-1258613434","careersUrl":"https://app.prime-career.com/diagnosis","businessNumber":"125-86-13434"},
+    {"name":"(주)에스와이에스리테일","crawlSourceId":"mid-1068101704","careersUrl":"https://www.ekn.kr/","businessNumber":"106-81-01704"},
+    {"name":"주식회사 신라레저","crawlSourceId":"mid-1268107513","careersUrl":"https://www.onetheclub.com/shilla","businessNumber":"126-81-07513"},
+    {"name":"주식회사 디딤이앤에프","crawlSourceId":"mid-8968100036","careersUrl":"https://www.ilyosisa.co.kr/","businessNumber":"896-81-00036"},
+    {"name":"(주)디에스브이에어앤씨","crawlSourceId":"mid-1098152390","careersUrl":"https://www.navercorp.com/","businessNumber":"109-81-52390"},
+    {"name":"(주)프라임엔지니어링","crawlSourceId":"mid-1438109312","careersUrl":"https://app.prime-career.com/diagnosis","businessNumber":"143-81-09312"},
+    {"name":"(주)엔코아","crawlSourceId":"mid-2298130104","careersUrl":"https://www.en-core.com/about/jobs","businessNumber":"229-81-30104"},
+    {"name":"한국씨엠씨 주식회사","crawlSourceId":"mid-1258192434","careersUrl":"https://www.hkcmc.co.kr/communication/recruit.jsp","businessNumber":"125-81-92434"}
   ]
 }
