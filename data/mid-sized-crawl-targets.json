@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T21:49:48.241Z",
+  "generatedAt": "2026-12-24T21:48:20.796Z",
   "source": "mme+heuristic",
   "targets": [
     {"name":"세운MPC","crawlSourceId":"mid-6098195021","careersUrl":"https://www.mpc.co.kr/recruit","businessNumber":"609-81-95021"},
@@ -6303,6 +6303,13 @@
     {"name":"(주)디에스브이에어앤씨","crawlSourceId":"mid-1098152390","careersUrl":"https://www.navercorp.com/","businessNumber":"109-81-52390"},
     {"name":"(주)프라임엔지니어링","crawlSourceId":"mid-1438109312","careersUrl":"https://app.prime-career.com/diagnosis","businessNumber":"143-81-09312"},
     {"name":"(주)엔코아","crawlSourceId":"mid-2298130104","careersUrl":"https://www.en-core.com/about/jobs","businessNumber":"229-81-30104"},
-    {"name":"한국씨엠씨 주식회사","crawlSourceId":"mid-1258192434","careersUrl":"https://www.hkcmc.co.kr/communication/recruit.jsp","businessNumber":"125-81-92434"}
+    {"name":"한국씨엠씨 주식회사","crawlSourceId":"mid-1258192434","careersUrl":"https://www.hkcmc.co.kr/communication/recruit.jsp","businessNumber":"125-81-92434"},
+    {"name":"오토플러스솔루션(주)","crawlSourceId":"mid-1428123553","careersUrl":"https://www.newsworks.co.kr/","businessNumber":"142-81-23553"},
+    {"name":"주식회사 엘비루셈","crawlSourceId":"mid-5138133971","careersUrl":"https://www.bzpp.co.kr/PC190131A00003/recruit","businessNumber":"513-81-33971"},
+    {"name":"대원메디테크 주식회사","crawlSourceId":"mid-1058746466","careersUrl":"https://www.goodpeople.or.kr/kor/main/main.html","businessNumber":"105-87-46466"},
+    {"name":"크리스탈제이드코리아","crawlSourceId":"mid-1208684555","careersUrl":"https://www.teamblind.com/","businessNumber":"120-86-84555"},
+    {"name":"솔브레인멤시스(주)","crawlSourceId":"mid-1198652257","careersUrl":"https://www.soulbrain.co.kr/m64.php?tab=1\\n[3]","businessNumber":"119-86-52257"},
+    {"name":"주식회사 대전유니온약품","crawlSourceId":"mid-1058602796","careersUrl":"http://www.sejungilbo.com","businessNumber":"105-86-02796"},
+    {"name":"리드코프","crawlSourceId":"mid-2138103413","careersUrl":"https://www.navercorp.com/","businessNumber":"213-81-03413"}
   ]
 }
